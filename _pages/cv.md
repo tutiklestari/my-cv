@@ -11,9 +11,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* M.Kom, Faculty of Science of Computer, Budi Luhur University, 2018
+* S.Si. Faculty of Science of Technology, Mercu Buana University, 2014
+* A.M.d. Faculty of Management of Computer, Bina Sarana Informatika University, 2011
 
 Work experience
 ======
